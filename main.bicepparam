@@ -1,0 +1,23 @@
+using './main.bicep'
+
+param vnet1location = 'eastus2'
+param vnet1AddressPrefixes = '10.0.0.0/16'
+param vnet1VirtualNetworkName = 'vnet1'
+param addressprefixsubnet1 = '10.0.0.0/18'
+param addressprefixsubnet2 = '10.0.64.0/18'
+param vnet1subnet1name = 'vlan1'
+param vnet1subnet2name = 'vlan2'
+param vnet2location = 'centralus'
+param vnet2AddressPrefixes = '172.16.0.0/16'
+param vnet2VirtualNetworkName = 'vnet2'
+param vnet2addressprefixsubnet1 = '172.16.0.0/18'
+param vnet2addressprefixsubnet2 = '172.16.64.0/18'
+param vnet2subnet1name = 'vlan1'
+param vnet2subnet2name = 'vlan2'
+param vnethubaddresssprefix = '192.168.0.0/24'
+param bastionprefix = '192.168.0.0/26'
+param vnethubname = 'vnethub'
+param defaultsubnetprefix = '192.168.0.64/26'
+param PrivateDNSname = 'jocma.test'
+param enableIPForwarding = false
+
